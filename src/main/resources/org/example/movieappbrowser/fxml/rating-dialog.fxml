@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<DialogPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.movieappbrowser.controller.RatingDialog">
+
+    <header>
+        <Label fx:id="movieTitle" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+        <Label fx:id="currentRatingLabel" style="-fx-text-fill: #f1c40f;"/>
+    </header>
+
+    <content>
+        <VBox spacing="15" style="-fx-padding: 10;">
+            <Label text="Your Rating:"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Slider fx:id="ratingSlider" min="0" max="10" blockIncrement="0.5"
+                        majorTickUnit="2" minorTickCount="1" snapToTicks="true"
+                        showTickMarks="true" showTickLabels="true" prefWidth="300"/>
+                <Label fx:id="ratingValueLabel" text="0.0 ★"
+                       style="-fx-font-weight: bold;"/>
+            </HBox>
+
+            <Label text="Your Review (Optional):"/>
+            <TextArea fx:id="reviewText" prefRowCount="4" wrapText="true"/>
+        </VBox>
+    </content>
+
+    <buttonTypes>
+        <ButtonType text="Submit" buttonData="OK_DONE"/>
+        <ButtonType text="Cancel" buttonData="CANCEL_CLOSE"/>
+    </buttonTypes>
+</DialogPane>

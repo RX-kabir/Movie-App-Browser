@@ -1,0 +1,28 @@
+.root {
+    -fx-base: #2c3e50;
+    -fx-background: #2c3e50;
+    -fx-control-inner-background: #34495e;
+    -fx-text-fill: white;
+    -fx-accent: #3498db;
+}
+
+/* All your existing dark theme styles */
+.top-bar {
+    -fx-padding: 15;
+    -fx-background-color: #2d3436;
+}
+
+.search-field {
+    -fx-pref-width: 300;
+    -fx-font-size: 14;
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+}
+
+.theme-toggle {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-size: 14;
+}
+
+/* ... rest of your dark theme styles ... */

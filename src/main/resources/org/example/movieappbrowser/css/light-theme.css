@@ -1,0 +1,56 @@
+.root {
+    -fx-base: #ecf0f1;
+    -fx-background: #ecf0f1;
+    -fx-control-inner-background: white;
+    -fx-text-fill: black;
+    -fx-accent: #3498db;
+}
+
+.top-bar {
+    -fx-padding: 15;
+    -fx-background-color: #bdc3c7;
+}
+
+.search-field {
+    -fx-pref-width: 300;
+    -fx-font-size: 14;
+    -fx-background-color: white;
+    -fx-text-fill: black;
+}
+
+.theme-toggle {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-size: 14;
+}
+
+.movie-title {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: black;
+}
+
+.movie-rating {
+    -fx-text-fill: #f39c12;
+    -fx-font-weight: bold;
+}
+
+.watch-later-button {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+}
+
+.watch-later-action-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.movie-tile-pane {
+    -fx-padding: 20;
+    -fx-background-color: #ecf0f1;
+}
+
+.movie-details-container {
+    -fx-padding: 20;
+    -fx-background-color: white;
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.movieappbrowser.controller.MainController"
+            stylesheets="@css/styles.css">
+
+    <!-- Top: Search and Filter Bar -->
+    <top>
+        <HBox spacing="10" styleClass="top-bar">
+            <TextField fx:id="searchField" promptText="Search movies..."
+                       styleClass="search-field"
+                       onAction="#handleSearch"/>
+
+            <ComboBox fx:id="genreFilter" styleClass="genre-filter"/>
+
+            <!-- Theme Toggle Button -->
+            <ToggleButton fx:id="themeToggle" styleClass="theme-toggle">
+                <Tooltip text="Toggle Light/Dark Mode"/>
+            </ToggleButton>
+
+            <!-- View Watch Later Button -->
+            <Button text="View Watch Later" fx:id="viewWatchLaterButton"
+                    onAction="#handleViewWatchLater"
+                    styleClass="watch-later-button">
+                <Tooltip text="View your saved movies"/>
+            </Button>
+        </HBox>
+    </top>
+
+    <!-- Rest of your FXML remains the same -->
+    <center>
+        <SplitPane dividerPositions="0.7" styleClass="main-split-pane">
+            <!-- Left: Movie Grid -->
+            <ScrollPane fitToWidth="true" styleClass="movie-grid-container">
+                <TilePane fx:id="moviesTilePane" hgap="20" vgap="20"
+                          prefColumns="4" styleClass="movie-tile-pane"/>
+            </ScrollPane>
+
+            <!-- Right: Movie Details -->
+            <VBox spacing="10" styleClass="movie-details-container">
+                <ImageView fx:id="currentMoviePoster" fitWidth="300"
+                           fitHeight="450" preserveRatio="true"
+                           styleClass="movie-poster"/>
+
+                <Label fx:id="currentMovieTitle" styleClass="movie-title"/>
+                <Label fx:id="currentMovieRating" styleClass="movie-rating"/>
+                <Label fx:id="currentMovieGenres" styleClass="movie-genres"/>
+                <Label fx:id="currentMovieCast" styleClass="movie-cast" wrapText="true"/>
+                <Label fx:id="currentMoviePlot" styleClass="movie-plot" wrapText="true"/>
+
+                <Button fx:id="watchLaterButton" text="Add to Watch Later"
+                        onAction="#handleWatchLater"
+                        styleClass="watch-later-action-button">
+                    <Tooltip text="Add this movie to your watchlist"/>
+                </Button>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>
